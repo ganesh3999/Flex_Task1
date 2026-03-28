@@ -1,0 +1,22 @@
+.container{
+    /* border: 2px solid red; */
+    background-color: black;
+    display:flex;
+    justify-content: start;
+    gap:10px;
+
+}
+.child{
+    margin-left: auto;
+}
+h2{
+    color : white;
+    margin: 0px;
+    font-family:'Times New Roman', Times, serif;
+    text-transform:uppercase;
+    font-size: 15px;
+    padding:10px;
+}
+img{
+    width:100%;
+}
